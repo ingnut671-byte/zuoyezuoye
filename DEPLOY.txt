@@ -1,0 +1,4 @@
+海丝文博 V6 · 深海拾遗
+Cloudflare Pages Direct Upload：上传此 ZIP（index.html 位于根目录）。已有 Pages 项目请在原项目创建新部署，保留原地址。此包使用本地 React UMD 和独立预编译模块，无需 npm 安装。可用 VS Code Live Server 预览。React + Vite 源码另附。
+V6 新增历史长卷、考古研究桌、一器之生、纹样苏醒、分段下潜与擦拭、浅青釉色、章节折叠和高亮、海底到修复的器物遮罩转场。保留 V5 其余功能。所有位图为 WebP。
+工艺、碎片、纹样、航线均为教学示意。进度在浏览器本地保存。正式 Vite 构建与 Cloudflare 在线部署尚未验证。
